@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/springcore/06-Lazy/pom.xml" />
+        <option value="$PROJECT_DIR$/springcore/05-Primary/pom.xml" />
+        <option value="$PROJECT_DIR$/springcore/Qualifiers/pom.xml" />
+        <option value="$PROJECT_DIR$/springcore/07-beans-scope/pom.xml" />
+        <option value="$PROJECT_DIR$/springcore/09-Bean-config/pom.xml" />
+        <option value="$PROJECT_DIR$/springcore/springcoredemo/pom.xml" />
+        <option value="$PROJECT_DIR$/springcore/setter-injection/pom.xml" />
+        <option value="$PROJECT_DIR$/springcore/08-Bean-lifecycle/pom.xml" />
+        <option value="$PROJECT_DIR$/springcore/Component-Scanning/pom.xml" />
+        <option value="$PROJECT_DIR$/SpringBootOverview/demo (1)/demo/pom.xml" />
+        <option value="$PROJECT_DIR$/SpringBootOverview/demo-actuator/demo/pom.xml" />
+        <option value="$PROJECT_DIR$/SpringBootOverview/demo-properties/demo/pom.xml" />
+        <option value="$PROJECT_DIR$/SpringBootOverview/demo-command-line/demo/pom.xml" />
+        <option value="$PROJECT_DIR$/SpringBootOverview/demo-actuator-security/demo/pom.xml" />
+        <option value="$PROJECT_DIR$/Springboot-rest-crud/01-springboot-rest-crud/pom.xml" />
+        <option value="$PROJECT_DIR$/Springboot-rest-crud/02-springboot-crud-rest-employee/pom.xml" />
+        <option value="$PROJECT_DIR$/Springboot-rest-crud/03-springboot-crud-rest-employee-using-data-jpa/pom.xml" />
+        <option value="$PROJECT_DIR$/Springboot-rest-crud/04-springboot-crud-rest-employee-using-data-Rest/pom.xml" />
+        <option value="$PROJECT_DIR$/05-spring-rest-security/00-spring-boot-rest-security-employee-starter-code/pom.xml" />
+        <option value="$PROJECT_DIR$/Springboot-hibernate-jpa-crud/01-cruddemo/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="loom-ea-25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

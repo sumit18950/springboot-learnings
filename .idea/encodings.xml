@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/05-spring-rest-security/00-spring-boot-rest-security-employee-starter-code/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SpringBootOverview/demo (1)/demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SpringBootOverview/demo-actuator-security/demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SpringBootOverview/demo-actuator/demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SpringBootOverview/demo-command-line/demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SpringBootOverview/demo-properties/demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Springboot-hibernate-jpa-crud/01-cruddemo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Springboot-rest-crud/01-springboot-rest-crud/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Springboot-rest-crud/02-springboot-crud-rest-employee/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Springboot-rest-crud/03-springboot-crud-rest-employee-using-data-jpa/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Springboot-rest-crud/04-springboot-crud-rest-employee-using-data-Rest/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/05-Primary/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/06-Lazy/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/07-beans-scope/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/08-Bean-lifecycle/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/09-Bean-config/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/Component-Scanning/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/Qualifiers/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/setter-injection/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/springcoredemo/src/main/java" charset="UTF-8" />
+  </component>
+</project>
